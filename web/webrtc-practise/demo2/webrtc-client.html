@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>WebRTC Client with WebSocket</title>
+</head>
+<body>
+
+<div id="buttons">
+    <label for="roomId"></label><input id="roomId" placeholder="请输入房间号" maxlength="40">
+    <button id="joinButton" onclick="joinMethod()">加入</button>
+    <button id="leaveButton" onclick="leaveMethod()">离开</button>
+</div>
+<div id="videos">
+    <video id="localVideo" autoplay muted>本地视频</video>
+    <video id="remoteVideo" autoplay>远程视频</video>
+</div>
+
+<script src="js/index.js"></script>
+<script src="js/my-websocket.js"></script>
+</body>
+
+</html>

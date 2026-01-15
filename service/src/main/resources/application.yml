@@ -1,0 +1,5 @@
+server:
+  port: 80
+
+upload:
+  path: D:/code/web/webrtc-practise/demo2/
